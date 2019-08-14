@@ -1,6 +1,6 @@
 ## What it does
 [![Demo Video](https://i.imgur.com/qrPXD25.png)](https://i.imgur.com/l0AfYFC.mp4)
-
+Link to [Demo Video](https://i.imgur.com/l0AfYFC.mp4)
 ## Installation
 ![Installing Mute Shader Nodes Add-On](https://imgur.com/Vgc0wRc.png)
 * Open Preferences
