@@ -1,6 +1,9 @@
 ## What it does
 [![Demo Video](https://i.imgur.com/qrPXD25.png)](https://i.imgur.com/l0AfYFC.mp4)
 Link to [Demo Video](https://i.imgur.com/l0AfYFC.mp4)
+The coconut tree leaves have normal maps applied. Performance drops to around 4FPS.
+After muting the normals node, they are no longer recalculated and performance goes up to around 35FPS.
+
 ## Installation
 ![Installing Mute Shader Nodes Add-On](https://imgur.com/Vgc0wRc.png)
 * Open Preferences
