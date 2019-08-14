@@ -1,5 +1,5 @@
 ## Installation
-![Installing Mute Shader Nodes Add-On](https://imgur.com/a/etnXlMn)
+![Installing Mute Shader Nodes Add-On](https://imgur.com/Vgc0wRc)
 * Open Preferences
 * Click Install Button
 * Locate .py file
