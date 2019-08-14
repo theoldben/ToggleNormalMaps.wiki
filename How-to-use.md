@@ -1,5 +1,5 @@
 ## What it does
-<blockquote class="imgur-embed-pub" lang="en" data-id="l0AfYFC"><a href="//imgur.com/l0AfYFC">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Demo Video](https://i.imgur.com/qrPXD25.png)
 
 ## Installation
 ![Installing Mute Shader Nodes Add-On](https://imgur.com/Vgc0wRc.png)
