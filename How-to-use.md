@@ -1,3 +1,6 @@
+## What it does
+[Imgur](https://i.imgur.com/l0AfYFC.mp4)
+
 ## Installation
 ![Installing Mute Shader Nodes Add-On](https://imgur.com/Vgc0wRc.png)
 * Open Preferences
